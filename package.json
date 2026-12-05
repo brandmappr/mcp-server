@@ -1,0 +1,51 @@
+{
+  "name": "@brandmappr/mcp-server",
+  "version": "1.5.1",
+  "description": "Data-only MCP server for BrandMappr: check brand coverage, estimate CSV costs, and retrieve location data",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "brandmappr-mcp-server": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "brandmappr",
+    "brand-locations",
+    "geospatial"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brandmappr/mcp-server.git"
+  },
+  "homepage": "https://brandmappr.com",
+  "bugs": {
+    "url": "https://github.com/brandmappr/mcp-server/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "overrides": {
+    "hono": "^4.13.23",
+    "@hono/node-server": "^2.1.11",
+    "fast-uri": "^4.2.4",
+    "ip-address": "^10.7.7"
+  },
+  "private": true
+}
